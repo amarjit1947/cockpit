@@ -1,0 +1,107 @@
+[
+  {
+    "section": "Standard Insights",
+    "insights": [
+      {
+        "headline": "AMZ CWT Shipping Volume Drops 1.17%",
+        "subtext": "In the AMZ segment, the average daily volume for CWT products has experienced a decrease of 0.2 units, representing a 1.17% reduction compared to the previous week.",
+        "details": [
+          "    AMZ CWT Shipping Volume Drops 1.17% ",
+          "  AMZ CWT Shipping Volume Drops 1.17% ",
+          "    AMZ CWT Shipping Volume Drops 1.17% "
+        ],
+        "dataTable": "{ Week Ending :{ 0 :25, 1 : June 07 , 2 : June 14 , 3 : June 21 }, TY Actual Volume :{ 0 :41000, 1 :35000, 2 :30000, 3 :25000}, LY Actual Volume :{ 0 :50000, 1 :60000, 2 :70000, 3 :55000}}"
+      },
+      {
+        "headline": " AMZ CWT Shipping Volume Rises 0.56% ",
+        "subtext": "The shipping volume for the product category CWT on Amazon (AMZ) has experienced a 0.56% increase compared to the previous week, with an average daily volume of 12.2 units.",
+        "details": [
+          "    AMZ CWT Shipping Volume Rises 0.56% "
+        ],
+        "dataTable": "{ Week Ending :{ 0 :25, 1 : June 07 , 2 : June 14 , 3 : June 21 }, TY Actual Volume :{ 0 :41000, 1 :35000, 2 :30000, 3 :25000}, LY Actual Volume :{ 0 :50000, 1 :60000, 2 :70000, 3 :55000}}"
+      },
+      {
+        "headline": " DEF Product Shipping Volume Rises 0.14% ",
+        "subtext": "The shipping volume for product DEF in the AMZ segment has experienced a 0.14% increase compared to the previous week, with an average daily volume of 3082.2 units.",
+        "details": [
+          "    DEF Product Shipping Volume Rises 0.14% "
+        ],
+        "dataTable": "{ Week Ending :{ 0 :25, 1 : June 07 , 2 : June 14 , 3 : June 21 }, TY Actual Volume :{ 0 :41000, 1 :35000, 2 :30000, 3 :25000}, LY Actual Volume :{ 0 :50000, 1 :60000, 2 :70000, 3 :55000}}"
+      },
+      {
+        "headline": " AMZ: DEF Shipping Volume Dips 0.10% ",
+        "subtext": "The average daily shipping volume for product DEF on Amazon (AMZ) has experienced a slight decrease of 0.10% compared to the previous week, with the current average daily volume standing at 13121.4 units.",
+        "details": [
+          "    AMZ: DEF Shipping Volume Dips 0.10% "
+        ],
+        "dataTable": "{ Week Ending :{ 0 :25, 1 : June 07 , 2 : June 14 , 3 : June 21 }, TY Actual Volume :{ 0 :41000, 1 :35000, 2 :30000, 3 :25000}, LY Actual Volume :{ 0 :50000, 1 :60000, 2 :70000, 3 :55000}}"
+      },
+      {
+        "headline": " Amazon LWT Shipping Volume Drops -34.09% ",
+        "subtext": "The average daily shipping volume for the product category LWT on Amazon (AMZ) has experienced a decrease of 0.340909090909091 or approximately -34.09% compared to the previous week.",
+        "details": [
+          "    Amazon LWT Shipping Volume Drops -34.09% "
+        ],
+        "dataTable": "{ Week Ending :{ 0 :25, 1 : June 07 , 2 : June 14 , 3 : June 21 }, TY Actual Volume :{ 0 :41000, 1 :35000, 2 :30000, 3 :25000}, LY Actual Volume :{ 0 :50000, 1 :60000, 2 :70000, 3 :55000}}"
+      }
+    ]
+  },
+  {
+    "section": "Top Insights",
+    "insights": [
+      {
+        "headline": " Amazon LWT Shipping Volume Drops -34.09% ",
+        "subtext": "The average daily shipping volume for the product category LWT on Amazon (AMZ) has experienced a decrease of 0.340909090909091 or approximately -34.09% compared to the previous week.",
+        "details": [
+          "    Amazon LWT Shipping Volume Drops -34.09% "
+        ],
+        "dataTable": "{ Week Ending :{ 0 :25, 1 : June 07 , 2 : June 14 , 3 : June 21 }, TY Actual Volume :{ 0 :41000, 1 :35000, 2 :30000, 3 :25000}, LY Actual Volume :{ 0 :50000, 1 :60000, 2 :70000, 3 :55000}}"
+      },
+      {
+        "headline": " Amazon LWT Shipping Volume Plummets 92.31% ",
+        "subtext": "The shipping volume for the Amazon (AMZ) segment, specifically for the Low Weight (LWT) product category, has experienced a decrease of 92.31% compared to the previous week. The average daily volume for this category is 0.2 units.",
+        "details": [
+          "    Amazon LWT Shipping Volume Plummets 92.31% "
+        ],
+        "dataTable": "{ Week Ending :{ 0 :25, 1 : June 07 , 2 : June 14 , 3 : June 21 }, TY Actual Volume :{ 0 :41000, 1 :35000, 2 :30000, 3 :25000}, LY Actual Volume :{ 0 :50000, 1 :60000, 2 :70000, 3 :55000}}"
+      },
+      {
+        "headline": " DAP CWT Shipping Volume Rises 2.55% ",
+        "subtext": "The DAP segment for CWT product has experienced a 2.545454545454545% increase in average daily volume, now averaging 15.6 units per day, compared to the previous week.",
+        "details": [
+          "    DAP CWT Shipping Volume Rises 2.55% "
+        ],
+        "dataTable": "{ Week Ending :{ 0 :25, 1 : June 07 , 2 : June 14 , 3 : June 21 }, TY Actual Volume :{ 0 :41000, 1 :35000, 2 :30000, 3 :25000}, LY Actual Volume :{ 0 :50000, 1 :60000, 2 :70000, 3 :55000}}"
+      }
+    ]
+  },
+  {
+    "section": "Emerging Insights",
+    "insights": [
+      {
+        "headline": " Amazon LWT Shipping Volume Drops -34.09% ",
+        "subtext": "The average daily shipping volume for the product category LWT on Amazon (AMZ) has experienced a decrease of 0.340909090909091 or approximately -34.09% compared to the previous week.",
+        "details": [
+          "    Amazon LWT Shipping Volume Drops -34.09% "
+        ],
+        "dataTable": "{ Week Ending :{ 0 :25, 1 : June 07 , 2 : June 14 , 3 : June 21 }, TY Actual Volume :{ 0 :41000, 1 :35000, 2 :30000, 3 :25000}, LY Actual Volume :{ 0 :50000, 1 :60000, 2 :70000, 3 :55000}}"
+      },
+      {
+        "headline": " Amazon LWT Shipping Volume Plummets 92.31% ",
+        "subtext": "The shipping volume for the Amazon (AMZ) segment, specifically for the Low Weight (LWT) product category, has experienced a decrease of 92.31% compared to the previous week. The average daily volume for this category is 0.2 units.",
+        "details": [
+          "    Amazon LWT Shipping Volume Plummets 92.31% "
+        ],
+        "dataTable": "{ Week Ending :{ 0 :25, 1 : June 07 , 2 : June 14 , 3 : June 21 }, TY Actual Volume :{ 0 :41000, 1 :35000, 2 :30000, 3 :25000}, LY Actual Volume :{ 0 :50000, 1 :60000, 2 :70000, 3 :55000}}"
+      },
+      {
+        "headline": " DAP CWT Shipping Volume Rises 2.55% ",
+        "subtext": "The DAP segment for CWT product has experienced a 2.545454545454545% increase in average daily volume, now averaging 15.6 units per day, compared to the previous week.",
+        "details": [
+          "    DAP CWT Shipping Volume Rises 2.55% "
+        ],
+        "dataTable": "{ Week Ending :{ 0 :25, 1 : June 07 , 2 : June 14 , 3 : June 21 }, TY Actual Volume :{ 0 :41000, 1 :35000, 2 :30000, 3 :25000}, LY Actual Volume :{ 0 :50000, 1 :60000, 2 :70000, 3 :55000}}"
+      }
+    ]
+  }
+]

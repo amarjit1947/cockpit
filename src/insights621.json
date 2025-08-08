@@ -1,0 +1,181 @@
+[
+  {
+    "section": "Standard Insights",
+    "insights": [
+      {
+        "headline": "\"AMZ ADV Shipping Volume Dips 0.59%\"",
+        "subtext": "The Amazon Advanced (AMZ ADV) shipping volume was 3,456,345 units, marking a decrease of 20,241 units or 0.59% compared to the previous week. This decline was predominantly due to changes in Expedited (EXP) shipping, which saw a decrease of 14,554 units or 1.18% week-over-week, and Non-Prime Direct (NDA) shipping, which experienced a decrease of 10,252 units or 3.35% week-over-week.",
+        "details": [
+          "DEF saw a volume change of 388 (14.39%).",
+          "DEF saw a volume change of -1,459 (-10.01%)."
+        ],
+        "dataTable": "{\"TM_PRD_END_DT\":{\"0\":1750464},\"Cust_Rpt_Segment_Cd\":{\"0\":\"AMZ\"},\"RPT_PROD_CATG_CD\":{\"0\":\"DEF\"},\"Average_Daily_Volume\":{\"0\":13121.4},\"Total_Net_Revenue\":{\"0\":850064.9000000003},\"4_Week_Avg_Volume\":{\"0\":13457.675},\"4_Week_Avg_Revenue\":{\"0\":786495.7075000005},\"Volume_Perc_of_Parent\":{\"0\":0.1406653016},\"Revenue_Perc_of_Parent\":{\"0\":0.1042506098}}"
+      },
+      {
+        "headline": "\"DAP ADV Drops 4.38% Due to GND, LWT Declines\"",
+        "subtext": "The DAP ADV (Daily Average Package Volume) was 912,297, marking a decrease of 38,316 or 4.38% compared to the previous week. This decline was predominantly due to shifts in Ground (GND) and Less-Than-Truckload (LWT) services. The GND service experienced a decrease of 18,625 or 4.14% in ADV, while the LWT service saw a reduction of 10,697 or 4.86% in ADV.",
+        "details": [
+          "GND saw a volume change of 15,067 (-174.07%).",
+          "EXP saw a volume change of 1,338 (-540.99%).",
+          "DEF saw a volume change of -2,509 (-25.92%)."
+        ],
+        "dataTable": "{\"TM_PRD_END_DT\":{\"0\":1750464},\"Cust_Rpt_Segment_Cd\":{\"0\":\"DAP\"},\"RPT_PROD_CATG_CD\":{\"0\":\"DEF\"},\"Average_Daily_Volume\":{\"0\":7168.4},\"Total_Net_Revenue\":{\"0\":575517.2399999996},\"4_Week_Avg_Volume\":{\"0\":8462.075},\"4_Week_Avg_Revenue\":{\"0\":645469.6449999997},\"Volume_Perc_of_Parent\":{\"0\":0.3164996247},\"Revenue_Perc_of_Parent\":{\"0\":0.2321317445}}"
+      },
+      {
+        "headline": "\"Shipping Volume Drops 4.97% WoW\"",
+        "subtext": "The ENT ADV (Entire Total Advance) for the period was 7,474,052, reflecting a week-over-week (WoW) decrease of 354,080 or -4.97%. This decline was predominantly due to shifts in Ground (GND) and Express (EXP) services. The GND service experienced a WoW decrease of 177,090 or -8.22%, while the EXP service saw a WoW decrease of 49,855 or -1.82%. These changes collectively contributed to the overall reduction in ENT ADV.",
+        "details": [
+          "EXP saw a volume change of 2,256 (38896.55%).",
+          "CWT saw a volume change of 80 (99.26%).",
+          "NDA saw a volume change of 5,782 (444.40%)."
+        ],
+        "dataTable": "{\"TM_PRD_END_DT\":{\"0\":1750464},\"Cust_Rpt_Segment_Cd\":{\"0\":\"ENT\"},\"RPT_PROD_CATG_CD\":{\"0\":\"NDA\"},\"Average_Daily_Volume\":{\"0\":7082.6},\"Total_Net_Revenue\":{\"0\":662623.0299999998},\"4_Week_Avg_Volume\":{\"0\":2771.2},\"4_Week_Avg_Revenue\":{\"0\":272528.6525},\"Volume_Perc_of_Parent\":{\"0\":0.0654565955},\"Revenue_Perc_of_Parent\":{\"0\":0.0680433848}}"
+      },
+      {
+        "headline": "\"SMB ADV Shipping Volume Drops 3.76%\"",
+        "subtext": "Summary: The Small and Medium Business (SMB) Advanced (ADV) shipping volume was 4,230,147, marking a decrease of 153,362 or 3.76% compared to the previous week. This decline was predominantly due to shifts in Ground (GND) and Express (EXP) services. The GND service experienced a decrease of 66,189 or 4.89%, while the EXP service saw a reduction of 29,101 or 1.52%.",
+        "details": [
+          "DEF saw a volume change of 393 (21833.33%).",
+          "DEF saw a volume change of 520 (2363.64%).",
+          "GND saw a volume change of 1,067 (265.13%)."
+        ],
+        "dataTable": "{\"TM_PRD_END_DT\":{\"0\":1750464},\"Cust_Rpt_Segment_Cd\":{\"0\":\"SMB\"},\"RPT_PROD_CATG_CD\":{\"0\":\"GND\"},\"Average_Daily_Volume\":{\"0\":1470.0},\"Total_Net_Revenue\":{\"0\":119490.71},\"4_Week_Avg_Volume\":{\"0\":736.8375},\"4_Week_Avg_Revenue\":{\"0\":60058.0575},\"Volume_Perc_of_Parent\":{\"0\":0.0373551535},\"Revenue_Perc_of_Parent\":{\"0\":0.033029883}}"
+      }
+    ]
+  },
+  {
+    "section": "Top Insights",
+    "insights": [
+      {
+        "headline": "\"Retail & Consumer Goods: 10.87% Volume Surge\"",
+        "subtext": "The Retail and Consumer Goods industry experienced a significant shift in shipping volume, with a notable increase of 9,167 units, representing a substantial 10.87% growth.",
+        "details": [
+          "DAP in GND achieved a priority score of 1.7605841765170687, with an average daily volume of 93,487. Week-over-week volume increased by 9,167 units."
+        ],
+        "dataTable": "{\"TM_PRD_END_DT\":{\"0\":1750464000000},\"Cust_Rpt_Segment_Cd\":{\"0\":\"DAP\"},\"RPT_PROD_CATG_CD\":{\"0\":\"GND\"},\"Average_Daily_Volume\":{\"0\":93487.0},\"Total_Net_Revenue\":{\"0\":5531691.7999999998},\"priority_score\":{\"0\":1.7605841765},\"Volume_WoW_Abs\":{\"0\":9167.0},\"Revenue_WoW_Abs\":{\"0\":1490051.5799999987}}"
+      },
+      {
+        "headline": "\"Shipping Volume Plummets 17.57% in Industry Unclassified\"",
+        "subtext": "The Industry Unclassified sector experienced a significant decrease in shipping volume, with a total reduction of 4,133 units, representing a substantial 17.57% drop.",
+        "details": [
+          "ENT in DEF achieved a priority score of 1.546645167746582, with an average daily volume of 19,386. Week-over-week volume increased by -4,133 units."
+        ],
+        "dataTable": "{\"TM_PRD_END_DT\":{\"0\":1750464000000},\"Cust_Rpt_Segment_Cd\":{\"0\":\"ENT\"},\"RPT_PROD_CATG_CD\":{\"0\":\"DEF\"},\"Average_Daily_Volume\":{\"0\":19386.2},\"Total_Net_Revenue\":{\"0\":1193824.0800000003},\"priority_score\":{\"0\":1.5466451677},\"Volume_WoW_Abs\":{\"0\":-4133.4},\"Revenue_WoW_Abs\":{\"0\":-261003.7000000002}}"
+      },
+      {
+        "headline": "\"Retail & Consumer Goods: 18.14% Shipping Volume Drop\"",
+        "subtext": "The Retail and Consumer Goods industry experienced a significant decrease in shipping volume, with a total reduction of 30,037 units, representing an 18.14% decline.",
+        "details": [
+          "ENT in DEF achieved a priority score of 1.4903539132895718, with an average daily volume of 135,584. Week-over-week volume increased by -30,037 units."
+        ],
+        "dataTable": "{\"TM_PRD_END_DT\":{\"0\":1750464000000},\"Cust_Rpt_Segment_Cd\":{\"0\":\"ENT\"},\"RPT_PROD_CATG_CD\":{\"0\":\"DEF\"},\"Average_Daily_Volume\":{\"0\":135583.8},\"Total_Net_Revenue\":{\"0\":11062402.2700000033},\"priority_score\":{\"0\":1.4903539133},\"Volume_WoW_Abs\":{\"0\":-30037.0},\"Revenue_WoW_Abs\":{\"0\":-1905002.0099999998}}"
+      },
+      {
+        "headline": "\"High Tech Client Sees 21833.33% Shipping Volume Boost\"",
+        "subtext": "The High Tech client experienced a significant surge in shipping volume, with a staggering increase of 21833.33% or 393 units.",
+        "details": [
+          "SMB in DEF achieved a priority score of 1828.9400843754688, with an average daily volume of 395. Week-over-week volume increased by 393 units."
+        ],
+        "dataTable": "{\"TM_PRD_END_DT\":{\"0\":1750464000000},\"Cust_Rpt_Segment_Cd\":{\"0\":\"SMB\"},\"RPT_PROD_CATG_CD\":{\"0\":\"DEF\"},\"Average_Daily_Volume\":{\"0\":394.8},\"Total_Net_Revenue\":{\"0\":101238.91},\"priority_score\":{\"0\":1828.9400843755},\"Volume_WoW_Abs\":{\"0\":393.0},\"Revenue_WoW_Abs\":{\"0\":101175.9}}"
+      },
+      {
+        "headline": "\"Client Unclassified Shipping Volume Skyrockets\"",
+        "subtext": "The shipping volume for Client Unclassified experienced a significant surge, increasing by 38896.55% to reach 2,256 units.",
+        "details": [
+          "ENT in EXP achieved a priority score of 870.6804771253297, with an average daily volume of 2,262. Week-over-week volume increased by 2,256 units."
+        ],
+        "dataTable": "{\"TM_PRD_END_DT\":{\"0\":1750464000000},\"Cust_Rpt_Segment_Cd\":{\"0\":\"ENT\"},\"RPT_PROD_CATG_CD\":{\"0\":\"EXP\"},\"Average_Daily_Volume\":{\"0\":2261.8},\"Total_Net_Revenue\":{\"0\":100776.97},\"priority_score\":{\"0\":870.6804771253},\"Volume_WoW_Abs\":{\"0\":2256.0},\"Revenue_WoW_Abs\":{\"0\":100566.47}}"
+      },
+      {
+        "headline": "\"High Tech Client Sees 2363.64% Shipping Volume Boost\"",
+        "subtext": "The High Tech client experienced a significant surge in shipping volume, with a staggering increase of 2363.64% or 520 units.",
+        "details": [
+          "SMB in DEF achieved a priority score of 43.131747102525566, with an average daily volume of 542. Week-over-week volume increased by 520 units."
+        ],
+        "dataTable": "{\"TM_PRD_END_DT\":{\"0\":1750464000000},\"Cust_Rpt_Segment_Cd\":{\"0\":\"SMB\"},\"RPT_PROD_CATG_CD\":{\"0\":\"DEF\"},\"Average_Daily_Volume\":{\"0\":542.0},\"Total_Net_Revenue\":{\"0\":23179.5},\"priority_score\":{\"0\":43.1317471025},\"Volume_WoW_Abs\":{\"0\":520.0},\"Revenue_WoW_Abs\":{\"0\":21785.38}}"
+      }
+    ]
+  },
+  {
+    "section": "Trend Insights",
+    "insights": [
+      {
+        "headline": "\"Professional Services Shipping Volume Fluctuates by 1593 Units\"",
+        "subtext": "The average daily shipping volume for the Professional Services industry has experienced a significant shift, deviating by 1593 units from the 4-week moving average. This change could indicate a notable fluctuation in demand or operational efficiency within the sector.",
+        "details": [
+          "ENT in DEF increased average daily volume by 0.1% compared to last week and by 0.0% year-over-year."
+        ],
+        "dataTable": "{\"TM_PRD_END_DT\":{\"0\":1750464000000},\"Cust_Rpt_Segment_Cd\":{\"0\":\"ENT\"},\"RPT_PROD_CATG_CD\":{\"0\":\"DEF\"},\"Average_Daily_Volume\":{\"0\":26223.8},\"4_Week_Avg_Volume\":{\"0\":24630.7625},\"Volume_WoW_Perc\":{\"0\":0.1337276162},\"Volume_YoY_Perc\":{\"0\":0.0108938677},\"Revenue_WoW_Perc\":{\"0\":0.0637292569},\"Revenue_YoY_Perc\":{\"0\":0.0759228448}}"
+      },
+      {
+        "headline": "\"High Tech Shipping Volume Deviates by 490 Units\"",
+        "subtext": "The High Tech industry's average daily shipping volume has experienced a significant shift, deviating by 490 units from the 4-week moving average. This change could indicate a trend or anomaly in the industry's shipping patterns. Further analysis is required to determine whether this is a temporary fluctuation or a more permanent shift.",
+        "details": [
+          "SMB in DEF increased average daily volume by 0.1% compared to last week and by 0.0% year-over-year."
+        ],
+        "dataTable": "{\"TM_PRD_END_DT\":{\"0\":1750464000000},\"Cust_Rpt_Segment_Cd\":{\"0\":\"SMB\"},\"RPT_PROD_CATG_CD\":{\"0\":\"DEF\"},\"Average_Daily_Volume\":{\"0\":8365.2},\"4_Week_Avg_Volume\":{\"0\":7875.6375},\"Volume_WoW_Perc\":{\"0\":0.1210098898},\"Volume_YoY_Perc\":{\"0\":0.0208185879},\"Revenue_WoW_Perc\":{\"0\":0.0781958789},\"Revenue_YoY_Perc\":{\"0\":0.0025378789}}"
+      },
+      {
+        "headline": "\"Healthcare Shipping Volume Deviates by 245 Units\"",
+        "subtext": "The healthcare industry's average daily shipping volume has experienced a significant shift, deviating by 245 units from the 4-week moving average. This change could indicate a trend or anomaly in the sector's logistics operations.",
+        "details": [
+          "AMZ in DEF increased average daily volume by 0.1% compared to last week and by 0.3% year-over-year."
+        ],
+        "dataTable": "{\"TM_PRD_END_DT\":{\"0\":1750464000000},\"Cust_Rpt_Segment_Cd\":{\"0\":\"AMZ\"},\"RPT_PROD_CATG_CD\":{\"0\":\"DEF\"},\"Average_Daily_Volume\":{\"0\":3082.2},\"4_Week_Avg_Volume\":{\"0\":2837.0375},\"Volume_WoW_Perc\":{\"0\":0.1439281473},\"Volume_YoY_Perc\":{\"0\":0.2816866267},\"Revenue_WoW_Perc\":{\"0\":0.7598365084},\"Revenue_YoY_Perc\":{\"0\":0.2733713201}}"
+      },
+      {
+        "headline": "\"Shipping Volume Surges by 50,984 Units\"",
+        "subtext": "The average daily shipping volume for the Client Retail and Consumer Goods sector has experienced a significant shift, increasing by 50,984 units compared to the 4-week moving average. This change indicates a notable uptick in demand or operational efficiency.",
+        "details": [
+          "ENT in LWT increased average daily volume by 0.4% compared to last week and by 0.0% year-over-year."
+        ],
+        "dataTable": "{\"TM_PRD_END_DT\":{\"0\":1750464000000},\"Cust_Rpt_Segment_Cd\":{\"0\":\"ENT\"},\"RPT_PROD_CATG_CD\":{\"0\":\"LWT\"},\"Average_Daily_Volume\":{\"0\":180422.4},\"4_Week_Avg_Volume\":{\"0\":129438.375},\"Volume_WoW_Perc\":{\"0\":0.3783055364},\"Volume_YoY_Perc\":{\"0\":0.0263297113},\"Revenue_WoW_Perc\":{\"0\":0.4187533712},\"Revenue_YoY_Perc\":{\"0\":0.1008311257}}"
+      },
+      {
+        "headline": "\"Shipping Volume Surges by 9617 Units\"",
+        "subtext": "The client's unclassified average daily shipping volume has experienced a significant shift, increasing by 9617 units compared to the 4-week average.",
+        "details": [
+          "SMB in LWT decreased average daily volume by 0.3% compared to last week and by 0.2% year-over-year."
+        ],
+        "dataTable": "{\"TM_PRD_END_DT\":{\"0\":1750464000000},\"Cust_Rpt_Segment_Cd\":{\"0\":\"SMB\"},\"RPT_PROD_CATG_CD\":{\"0\":\"LWT\"},\"Average_Daily_Volume\":{\"0\":34892.8},\"4_Week_Avg_Volume\":{\"0\":25276.2375},\"Volume_WoW_Perc\":{\"0\":-0.3164948736},\"Volume_YoY_Perc\":{\"0\":-0.198006785},\"Revenue_WoW_Perc\":{\"0\":-0.3277992076},\"Revenue_YoY_Perc\":{\"0\":-0.0561079769}}"
+      },
+      {
+        "headline": "\"High Tech Client's Shipping Volume Surges\"",
+        "subtext": "The High Tech client's average daily shipping volume has experienced a significant shift, increasing by 4311 units compared to the 4-week moving average.",
+        "details": [
+          "ENT in NDA increased average daily volume by 4.4% compared to last week and by 0.5% year-over-year."
+        ],
+        "dataTable": "{\"TM_PRD_END_DT\":{\"0\":1750464000000},\"Cust_Rpt_Segment_Cd\":{\"0\":\"ENT\"},\"RPT_PROD_CATG_CD\":{\"0\":\"NDA\"},\"Average_Daily_Volume\":{\"0\":7082.6},\"4_Week_Avg_Volume\":{\"0\":2771.2},\"Volume_WoW_Perc\":{\"0\":4.4439661799},\"Volume_YoY_Perc\":{\"0\":0.4593670156},\"Revenue_WoW_Perc\":{\"0\":3.9052604017},\"Revenue_YoY_Perc\":{\"0\":0.3146230382}}"
+      }
+    ]
+  },
+  {
+    "section": "Emerging Insights",
+    "insights": [
+      {
+        "headline": "\"SMB Shipping Volume Skyrockets 21,833%\"",
+        "subtext": "The Small and Medium-sized Business (SMB) segment has experienced a significant surge in shipping volume, with a Week-over-Week (WoW) change of 393.0, representing a staggering 21833.33% increase. This substantial growth positions SMB as one of the leading contributors in terms of volume.",
+        "details": [
+          "Emerging insight: Significant surged in volume for SMB (DEF). Volume changed by 393 units week-over-week and by 392 units year-over-year."
+        ],
+        "dataTable": "{\"TM_PRD_END_DT\":{\"0\":1750464000000},\"Cust_Rpt_Segment_Cd\":{\"0\":\"SMB\"},\"RPT_PROD_CATG_CD\":{\"0\":\"DEF\"},\"Average_Daily_Volume\":{\"0\":394.8},\"4_Week_Avg_Volume\":{\"0\":112.3375},\"priority_score\":{\"0\":1828.9400843755},\"Volume_WoW_Abs\":{\"0\":393.0},\"Volume_WoW_Perc\":{\"0\":218.3333333333},\"Volume_YoY_Abs\":{\"0\":392.4},\"Volume_YoY_Perc\":{\"0\":163.5}}"
+      },
+      {
+        "headline": "\"DAP Segment Volume Plummets 174% WoW\"",
+        "subtext": "Summary: Segment DAP has experienced a significant decrease in shipping volume, with a week-over-week (WoW) change of -174.07%. This translates to a volume reduction of 15066.599999999999 units. This shift positions Segment DAP among the top movers in terms of volume change.",
+        "details": [
+          "Emerging insight: Significant surged in volume for DAP (GND). Volume changed by 15067 units week-over-week and by -13218 units year-over-year."
+        ],
+        "dataTable": "{\"TM_PRD_END_DT\":{\"0\":1750464000000},\"Cust_Rpt_Segment_Cd\":{\"0\":\"DAP\"},\"RPT_PROD_CATG_CD\":{\"0\":\"GND\"},\"Average_Daily_Volume\":{\"0\":6411.2},\"4_Week_Avg_Volume\":{\"0\":2957.1625},\"priority_score\":{\"0\":19.0116053386},\"Volume_WoW_Abs\":{\"0\":15066.6},\"Volume_WoW_Perc\":{\"0\":-1.740716778},\"Volume_YoY_Abs\":{\"0\":-13217.6},\"Volume_YoY_Perc\":{\"0\":-0.6733778937}}"
+      },
+      {
+        "headline": "\"Segment ENT Volume Skyrockets 38896.55% WoW\"",
+        "subtext": "Segment ENT has experienced an extraordinary week-over-week (WoW) volume change, with a significant increase of 38896.55%. This surge places Segment ENT among the top movers, indicating a substantial growth in shipping volume.",
+        "details": [
+          "Emerging insight: Significant surged in volume for ENT (EXP). Volume changed by 2256 units week-over-week and by 2254 units year-over-year."
+        ],
+        "dataTable": "{\"TM_PRD_END_DT\":{\"0\":1750464000000},\"Cust_Rpt_Segment_Cd\":{\"0\":\"ENT\"},\"RPT_PROD_CATG_CD\":{\"0\":\"EXP\"},\"Average_Daily_Volume\":{\"0\":2261.8},\"4_Week_Avg_Volume\":{\"0\":569.4375},\"priority_score\":{\"0\":870.6804771253},\"Volume_WoW_Abs\":{\"0\":2256.0},\"Volume_WoW_Perc\":{\"0\":388.9655172414},\"Volume_YoY_Abs\":{\"0\":2254.2},\"Volume_YoY_Perc\":{\"0\":296.6052631579}}"
+      }
+    ]
+  }
+]

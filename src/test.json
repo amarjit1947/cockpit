@@ -1,0 +1,216 @@
+ [	
+  {
+    "section": "Standard Insights", 
+    "insights" : [
+    {
+      "headline": "Volume Growth Trend",
+      "subtext": "US domestic volume increaed by 15.3% compared to last quaret,r driven primarily by e-commerce growth",
+      "details": [
+    "15.3% increase driven by e-commerce expansion",
+    "Peak growth observed in metropolitan areas",
+    "Weekend delivery requests increased significantly"
+    ],
+    "dataTable": {
+    "columns": ["Week", "TY Actual", "LY Actual"],
+    "rows": [
+        ["June 7", "125,000", "142,000"],
+        ["June 14", "98,500", "108,200"],
+        ["June 21", "87,300", "95,800"],
+        ["June 28", "45,200", "52,100"]
+      ]
+    }
+    },
+    {
+      "headline": "Revenue Optimization",
+      "subtext": "Peak pricing strategies during holiday season generated 3% higher revenue per package",
+      "details": [
+    "15.3% increase driven by e-commerce expansion",
+    "Peak growth observed in metropolitan areas",
+    "Weekend delivery requests increased significantly"
+    ],
+    "dataTable": {
+    "columns": ["Week", "TY Actual", "LY Actual"],
+    "rows": [
+        ["June 7", "125,000", "142,000"],
+        ["June 14", "98,500", "108,200"],
+        ["June 21", "87,300", "95,800"],
+        ["June 28", "45,200", "52,100"]
+      ]
+    }
+    },
+      {
+      "headline": "Regional Performance",
+      "subtext": "West Coast operations showing strongest growth with 18% increase in package volume",
+      "details": [
+    "15.3% increase driven by e-commerce expansion",
+    "Peak growth observed in metropolitan areas",
+    "Weekend delivery requests increased significantly"
+    ],
+    "dataTable": {
+    "columns": ["Week", "TY Actual", "LY Actual"],
+    "rows": [
+        ["June 7", "125,000", "142,000"],
+        ["June 14", "98,500", "108,200"],
+        ["June 21", "87,300", "95,800"],
+        ["June 28", "45,200", "52,100"]
+      ]
+    }
+    },
+      {
+      "headline": "Service Mix Analysis",
+      "subtext": "Next Day Air services contribute 34% of total revenue desipite being 12% of volume",
+      "details": [
+    "15.3% increase driven by e-commerce expansion",
+    "Peak growth observed in metropolitan areas",
+    "Weekend delivery requests increased significantly"
+    ],
+    "dataTable": {
+    "columns": ["Week", "TY Actual", "LY Actual"],
+    "rows": [
+        ["June 7", "125,000", "142,000"],
+        ["June 14", "98,500", "108,200"],
+        ["June 21", "87,300", "95,800"],
+        ["June 28", "45,200", "52,100"]
+      ]
+    }
+    }
+    ,	 {
+      "headline": "Seasonal Patterns",
+      "subtext": "Q4 volume surge of 28% aligns with historical holiday shopping patterns",
+      "details": [
+    "15.3% increase driven by e-commerce expansion",
+    "Peak growth observed in metropolitan areas",
+    "Weekend delivery requests increased significantly"
+    ],
+    "dataTable": {
+    "columns": ["Week", "TY Actual", "LY Actual"],
+    "rows": [
+        ["June 7", "125,000", "142,000"],
+        ["June 14", "98,500", "108,200"],
+        ["June 21", "87,300", "95,800"],
+        ["June 28", "45,200", "52,100"]
+      ]
+    }
+    }
+    
+  ]
+  },
+  {
+    "section": "Top Insights", 
+    "insights" : [
+    {
+      "headline": "Ground delivery optimization saved $2.3M in operational costs",
+      "subtext": "US domestic volume increaed by 15.3% compared to last quaret,r driven primarily by e-commerce growth",
+      "details": [
+    "15.3% increase driven by e-commerce expansion",
+    "Peak growth observed in metropolitan areas",
+    "Weekend delivery requests increased significantly"
+    ],
+    "dataTable": {
+    "columns": ["Week", "TY Actual", "LY Actual"],
+    "rows": [
+        ["June 7", "125,000", "142,000"],
+        ["June 14", "98,500", "108,200"],
+        ["June 21", "87,300", "95,800"],
+        ["June 28", "45,200", "52,100"]
+      ]
+    }
+    },
+    {
+      "headline": "Air service demand increased 12% in metropolitan areas",
+      "subtext": "Peak pricing strategies during holiday season generated 3% higher revenue per package",
+      "details": [
+    "15.3% increase driven by e-commerce expansion",
+    "Peak growth observed in metropolitan areas",
+    "Weekend delivery requests increased significantly"
+    ],
+    "dataTable": {
+    "columns": ["Week", "TY Actual", "LY Actual"],
+    "rows": [
+        ["June 7", "125,000", "142,000"],
+        ["June 14", "98,500", "108,200"],
+        ["June 21", "87,300", "95,800"],
+        ["June 28", "45,200", "52,100"]
+      ]
+    }
+    },
+    {
+      "headline": "Service Mix Analysis",
+      "subtext": "Next Day Air services contribute 34% of total revenue desipite being 12% of volume",
+      "details": [
+    "15.3% increase driven by e-commerce expansion",
+    "Peak growth observed in metropolitan areas",
+    "Weekend delivery requests increased significantly"
+    ],
+    "dataTable": {
+    "columns": ["Week", "TY Actual", "LY Actual"],
+    "rows": [
+        ["June 7", "125,000", "142,000"],
+        ["June 14", "98,500", "108,200"],
+        ["June 21", "87,300", "95,800"],
+        ["June 28", "45,200", "52,100"]
+      ]
+    }
+    }	 
+  ]
+  },
+  {
+    "section": "Emerging Insights", 
+    "insights" : [
+    {
+      "headline": "Weekend delivery requests up 45% in suburban markets ",
+      "subtext": "US domestic volume increaed by 15.3% compared to last quaret,r driven primarily by e-commerce growth",
+      "details": [
+    "15.3% increase driven by e-commerce expansion",
+    "Peak growth observed in metropolitan areas",
+    "Weekend delivery requests increased significantly"
+    ],
+    "dataTable": {
+    "columns": ["Week", "TY Actual", "LY Actual"],
+    "rows": [
+        ["June 7", "125,000", "142,000"],
+        ["June 14", "98,500", "108,200"],
+        ["June 21", "87,300", "95,800"],
+        ["June 28", "45,200", "52,100"]
+      ]
+    }
+    },
+    {
+      "headline": "Healthcare logistics segment growing 22% year-over-year",
+      "subtext": "Peak pricing strategies during holiday season generated 3% higher revenue per package",
+      "details": [
+    "15.3% increase driven by e-commerce expansion",
+    "Peak growth observed in metropolitan areas",
+    "Weekend delivery requests increased significantly"
+    ],
+    "dataTable": {
+    "columns": ["Week", "TY Actual", "LY Actual"],
+    "rows": [
+        ["June 7", "125,000", "142,000"],
+        ["June 14", "98,500", "108,200"],
+        ["June 21", "87,300", "95,800"],
+        ["June 28", "45,200", "52,100"]
+      ]
+    }
+    },
+    {
+      "headline": "Something incredibly amazing here",
+      "subtext": "Next Day Air services contribute 34% of total revenue desipite being 12% of volume",
+      "details": [
+    "15.3% increase driven by e-commerce expansion",
+    "Peak growth observed in metropolitan areas",
+    "Weekend delivery requests increased significantly"
+    ],
+    "dataTable": {
+    "columns": ["Week", "TY Actual", "LY Actual"],
+    "rows": [
+        ["June 7", "125,000", "142,000"],
+        ["June 14", "98,500", "108,200"],
+        ["June 21", "87,300", "95,800"],
+        ["June 28", "45,200", "52,100"]
+      ]
+    }
+    }	 
+  ]
+  }
+  ]

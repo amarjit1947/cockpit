@@ -1,0 +1,5 @@
+[
+  { "question": "What is your name?", "answer": "I am Amarjit Singh" },
+  { "question": "How does this work?", "answer": "It works by matching your input to known questions." },
+  { "question": "What can you do?", "answer": "I can answer questions and help you with your tasks." }
+]
